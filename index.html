@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0c0b">
+<meta name="description" content="SM HUB brings music discovery, movies, TV shows and offline entertainment together in one Android app.">
+<title>SM HUB — Listen. Watch. One app.</title>
+<link rel="icon" href="images/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="images/logo.png">
+<!-- Replace https://smhub.example with your real domain -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="SM HUB — Listen. Watch. One app.">
+<meta property="og:description" content="Music discovery, movies, TV shows and offline entertainment in one Android app.">
+<meta property="og:url" content="https://smhub.example/">
+<meta property="og:image" content="https://smhub.example/images/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="SM HUB home"><img src="images/logo.png" alt="" width="36" height="36"><span>SM&nbsp;HUB</span></a>
+  <nav id="nav" aria-label="Main">
+    <a href="#modes">Modes</a><a href="#listen">Listen</a><a href="#watch">Watch</a><a href="#install">Install</a><a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-sm" href="#get"><i data-lucide="download" aria-hidden="true"></i>Get the app</a>
+  <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i data-lucide="menu" aria-hidden="true"></i></button>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="h1">
+    <p class="tag mono"><i data-lucide="radio" aria-hidden="true"></i> Android 7.0+ · Version&nbsp;1.0</p>
+    <h1 id="h1" class="split">
+      <span class="l">Listen</span><span class="slash" aria-hidden="true">/</span><span class="w">Watch</span>
+    </h1>
+    <p class="lede">Music charts, playlists, movies, series and an offline library — one Android app that switches with your mood.</p>
+    <div class="actions">
+      <a class="btn" href="#get"><i data-lucide="download" aria-hidden="true"></i>Get SM HUB</a>
+      <a class="btn btn-ghost" href="#modes"><i data-lucide="arrow-down" aria-hidden="true"></i>See how it works</a>
+    </div>
+    <div class="stage">
+      <figure class="phone p-l"><img src="images/music-view.png" alt="SM HUB music player" width="1080" height="2340"></figure>
+      <figure class="phone p-c"><img src="images/hud-choice.png" alt="SM HUB mode selection screen" width="1080" height="2340" fetchpriority="high"></figure>
+      <figure class="phone p-r"><img src="images/movie-detai-page.png" alt="SM HUB movie details page" width="1080" height="2340"></figure>
+    </div>
+  </section>
+
+  <section class="ticker" aria-label="Highlights"><button class="tick-btn" type="button" aria-label="Pause animation" aria-pressed="false"><i data-lucide="pause" aria-hidden="true"></i></button><div class="track mono" aria-hidden="true">
+    <span><i data-lucide="music-2"></i>Live charts</span><span><i data-lucide="film"></i>Trailers</span><span><i data-lucide="list-music"></i>Playlists</span><span><i data-lucide="tv"></i>Series</span><span><i data-lucide="download-cloud"></i>Offline</span><span><i data-lucide="cloud"></i>Cloud sync</span>
+    <span><i data-lucide="music-2"></i>Live charts</span><span><i data-lucide="film"></i>Trailers</span><span><i data-lucide="list-music"></i>Playlists</span><span><i data-lucide="tv"></i>Series</span><span><i data-lucide="download-cloud"></i>Offline</span><span><i data-lucide="cloud"></i>Cloud sync</span>
+  </div></section>
+
+  <section class="wrap" id="modes" aria-labelledby="modes-h">
+    <p class="kicker mono">01 — The hub</p>
+    <h2 id="modes-h">Pick a side. Switch anytime.</h2>
+    <div class="modes">
+      <a class="mode mode-l reveal" href="#listen">
+        <span class="mode-ic"><i data-lucide="audio-lines" aria-hidden="true"></i></span>
+        <h3>Music mode</h3><p>Charts, genres, playlists and a player that moves with the artwork.</p>
+        <img src="images/discover-music-mode.jpg" alt="Music discovery screen" width="591" height="1280" loading="lazy">
+        <span class="go mono">Explore <i data-lucide="arrow-up-right" aria-hidden="true"></i></span>
+      </a>
+      <a class="mode mode-w reveal" href="#watch">
+        <span class="mode-ic"><i data-lucide="clapperboard" aria-hidden="true"></i></span>
+        <h3>Cinema mode</h3><p>Movies, series, trailers and network catalogs in one library.</p>
+        <img src="images/home-movie-mode.jpg" alt="Cinema home screen" width="591" height="1280" loading="lazy">
+        <span class="go mono">Explore <i data-lucide="arrow-up-right" aria-hidden="true"></i></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="feat feat-l" id="listen" aria-labelledby="listen-h">
+    <div class="wrap feat-grid">
+      <div>
+        <p class="kicker mono">02 — Listen</p>
+        <h2 id="listen-h">Press play.<br>Stay in rhythm.</h2>
+        <ul class="list">
+          <li><i data-lucide="trending-up" aria-hidden="true"></i><div><b>Live discovery</b><span>YouTube Music charts, trending tracks, curated genres.</span></div></li>
+          <li><i data-lucide="library" aria-hidden="true"></i><div><b>Your library</b><span>Favorites, custom playlists, synced profile.</span></div></li>
+          <li><i data-lucide="headphones" aria-hidden="true"></i><div><b>Immersive playback</b><span>Background audio, queue controls, cover/video mode.</span></div></li>
+        </ul>
+      </div>
+      <div class="shots reveal">
+        <img src="images/music-view.png" alt="Now playing screen" width="1080" height="2340" loading="lazy">
+        <img src="images/discover-music-mode.jpg" alt="Music charts screen" width="591" height="1280" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="feat feat-w" id="watch" aria-labelledby="watch-h">
+    <div class="wrap feat-grid rev">
+      <div>
+        <p class="kicker mono">03 — Watch</p>
+        <h2 id="watch-h">Make room for<br>movie night.</h2>
+        <ul class="list">
+          <li><i data-lucide="sparkles" aria-hidden="true"></i><div><b>Made to explore</b><span>Spotlight titles, trending shelves, trailers, genres.</span></div></li>
+          <li><i data-lucide="tv-minimal-play" aria-hidden="true"></i><div><b>Network catalogs</b><span>Browse collections across popular streaming networks.</span></div></li>
+          <li><i data-lucide="hard-drive-download" aria-hidden="true"></i><div><b>Take it offline</b><span>Save supported content to your offline library.</span></div></li>
+        </ul>
+      </div>
+      <div class="shots reveal">
+        <img src="images/episodes-view.png" alt="Episode browser and player" width="1080" height="2340" loading="lazy">
+        <img src="images/network-view.png" alt="Streaming network catalog" width="1080" height="2340" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="tech" aria-labelledby="tech-h">
+    <p class="kicker mono">04 — Under the hood</p>
+    <h2 id="tech-h">Native, synced, built to last.</h2>
+    <div class="tech">
+      <div class="cell reveal"><i data-lucide="code-xml" aria-hidden="true"></i><b>Kotlin + Compose</b><span>Native Android UI</span></div>
+      <div class="cell reveal"><i data-lucide="circle-play" aria-hidden="true"></i><b>Media3 ExoPlayer</b><span>Audio and video playback</span></div>
+      <div class="cell reveal"><i data-lucide="shield-check" aria-hidden="true"></i><b>Firebase</b><span>Auth and cloud sync</span></div>
+      <div class="cell reveal"><i data-lucide="database" aria-hidden="true"></i><b>Offline cache</b><span>Cached feeds, saved media</span></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="get" aria-labelledby="get-h">
+    <div class="cta reveal">
+      <div>
+        <h2 id="get-h">Your music. Your movies.<br>Your pace.</h2>
+        <a class="btn" id="dl" href="#get"><i data-lucide="smartphone" aria-hidden="true"></i>Download for Android</a>
+        <p class="note mono" id="dl-note" aria-live="polite">Android 7.0 or later · Min SDK 24</p>
+        <dl class="meta mono">
+          <div><dt>Version</dt><dd data-rel="version"></dd></div>
+          <div><dt>Size</dt><dd data-rel="size"></dd></div>
+          <div><dt>Released</dt><dd data-rel="date"></dd></div>
+          <div class="sha"><dt>SHA-256</dt><dd data-rel="sha256"></dd></div>
+        </dl>
+      </div>
+      <img src="images/hud-choice.png" alt="SM HUB home screen" width="1080" height="2340" loading="lazy">
+    </div>
+  </section>
+
+  <section class="wrap" id="install" aria-labelledby="install-h">
+    <p class="kicker mono">05 — Install</p>
+    <h2 id="install-h">Installed in under a minute.</h2>
+    <ol class="steps">
+      <li class="reveal"><i data-lucide="download" aria-hidden="true"></i><b>Download the APK</b><span>Tap the download button and keep the file when your browser asks.</span></li>
+      <li class="reveal"><i data-lucide="shield-alert" aria-hidden="true"></i><b>Allow the install</b><span>Android will ask to allow installs from your browser. Tap Settings, turn on “Allow from this source”, then go back.</span></li>
+      <li class="reveal"><i data-lucide="folder-open" aria-hidden="true"></i><b>Open the file</b><span>Open SM HUB from your notifications or Downloads folder and tap Install.</span></li>
+      <li class="reveal"><i data-lucide="circle-check" aria-hidden="true"></i><b>Sign in and play</b><span>Create an account to sync favorites and playlists across devices.</span></li>
+    </ol>
+  </section>
+
+  <section class="wrap" id="faq" aria-labelledby="faq-h">
+    <p class="kicker mono">06 — Questions</p>
+    <h2 id="faq-h">Good to know.</h2>
+    <div class="faq">
+      <details><summary>Is SM HUB free?<i data-lucide="plus" aria-hidden="true"></i></summary><p>Yes. SM HUB is free to download and use.</p></details>
+      <details><summary>Do I need an account?<i data-lucide="plus" aria-hidden="true"></i></summary><p>You can browse without one. An account lets you sync favorites, playlists and your profile through the cloud.</p></details>
+      <details><summary>Which phones does it work on?<i data-lucide="plus" aria-hidden="true"></i></summary><p>Any phone running Android 7.0 or later. iPhone is not supported.</p></details>
+      <details><summary>Why is it not on Google Play?<i data-lucide="plus" aria-hidden="true"></i></summary><p>SM HUB is distributed directly as an APK. Compare the SHA-256 checksum next to the download button to confirm your file is genuine.</p></details>
+      <details><summary>How do I update?<i data-lucide="plus" aria-hidden="true"></i></summary><p>Download the newest APK from this page and install it over the old version. Your data stays in place.</p></details>
+    </div>
+  </section>
+
+  <section class="wrap" id="changelog" aria-labelledby="log-h">
+    <p class="kicker mono">07 — Changelog</p>
+    <h2 id="log-h">What’s new.</h2>
+    <article class="log"><p class="mono">v1.0 · First release</p><ul><li>Music mode with live charts, genres and playlists</li><li>Cinema mode with movies, series, trailers and network catalogs</li><li>Offline library and Firebase cloud sync</li></ul></article>
+  </section>
+</main>
+
+<footer class="wrap foot mono">
+  <span>© <span id="yr"></span> SM&nbsp;HUB</span>
+  <a href="privacy.html">Privacy</a>
+  <a href="#top">Back to top <i data-lucide="arrow-up" aria-hidden="true"></i></a>
+</footer>
+</body>
+</html>

@@ -1,7 +1,13 @@
 (() => {
   'use strict';
   // Fill these in when the release is published.
-  const RELEASE = { url: '', version: '1.0', size: '— MB', date: '—', sha256: 'Published with the release' };
+  const RELEASE = {
+     url: 'https://github.com/MEDELBOU3/SM-music-movie-android-app/releases/latest/download/SM-HUB-v1.0.0.apk',
+     version: '1.0.0',
+     size: '18.74 MB',
+     date: '11 Dec 2026',
+     sha256: '—'
+  };
   const APK_URL = RELEASE.url;
 
   document.addEventListener('DOMContentLoaded', () => {

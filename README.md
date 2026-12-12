@@ -64,7 +64,7 @@ Music mode gets its charts, search results and tracks from the **YouTube Data AP
 To make music load reliably, add **your own free key**:
 
 <p align="center">
-  <img src="images/music-mode-ui/api-key-dialog.png" width="300" alt="YouTube Data API v3 Key dialog in the Profile tab">
+  <img src="images/put-api-for-loading-data.jpeg" width="300" alt="YouTube Data API v3 Key dialog in the Profile tab">
 </p>
 
 1. Open the **Profile** tab.

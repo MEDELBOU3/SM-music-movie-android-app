@@ -116,16 +116,28 @@ h2{font-size:clamp(2.2rem,5vw,4rem);margin-bottom:1.5rem}
 .faq p{color:var(--mu);padding:0 1.5rem 1.4rem;max-width:44rem}
 
 /* footer */
-.foot{display:flex;justify-content:space-between;padding-block:2rem;color:var(--mu);gap:1.5rem;flex-wrap:wrap}
-.foot span{margin-right:auto}
-.foot a{display:inline-flex;gap:.4rem;align-items:center}
-.foot a:hover{color:var(--tx)}
+.foot{background:var(--s1);margin-top:2rem;padding-top:5rem;overflow:hidden}
+.foot-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:3rem;padding-block:0 4rem}
+.foot-brand p{color:var(--mu);margin:1rem 0 1.5rem;max-width:22rem}
+.foot-col{display:grid;align-content:start;gap:.2rem}
+.foot-col h3{font-size:1.05rem;margin-bottom:.8rem}
+.foot-col a{display:flex;align-items:center;gap:.5rem;color:var(--mu);padding:.3rem 0;transition:color .2s}
+.foot-col a:hover{color:var(--or)}
+.foot-word{font:800 clamp(4rem,17vw,16rem)/.8 Syne,sans-serif;letter-spacing:-.05em;color:var(--or);text-align:center;white-space:nowrap;padding-bottom:1rem;user-select:none}
+.foot-base{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-block:1.5rem;color:var(--mu);font-size:.9rem}
+.foot-base a{display:inline-flex;gap:.4rem;align-items:center}
+.foot-base a:hover{color:var(--tx)}
 
 /* policy pages */
 .policy{max-width:44rem}
 .policy h1{font-size:clamp(2.5rem,6vw,4rem);margin:1rem 0 2rem}
 .policy h2{font-size:1.5rem;margin:2.5rem 0 .75rem}
-.policy p{color:var(--mu)}
+.policy p,.policy li{color:var(--mu)}
+.policy ul{padding-left:1.2rem;display:grid;gap:.4rem}
+.policy .upd{margin-bottom:1.5rem}
+.policy .note{background:var(--s1);border-radius:16px;padding:1rem 1.25rem;color:var(--tx);margin-bottom:1rem}
+.policy .back{display:inline-flex;gap:.4rem;align-items:center;color:var(--mu);margin-bottom:1rem}
+.policy .back:hover{color:var(--tx)}
 .policy a{color:var(--or)}
 
 /* reveal (set by script only when GSAP loads) */
@@ -158,3 +170,9 @@ h2{font-size:clamp(2.2rem,5vw,4rem);margin-bottom:1.5rem}
   .actions,.facts{justify-content:center}
   .stage{height:min(72svh,560px)}
 }
+
+@media (max-width:860px){
+  .foot-top{grid-template-columns:1fr 1fr}
+  .foot-brand{grid-column:1/-1}
+}
+@media (max-width:520px){.foot-top{grid-template-columns:1fr}}

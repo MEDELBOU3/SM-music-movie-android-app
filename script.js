@@ -85,7 +85,10 @@
 
     // One orchestrated moment: hero entrance
     gsap.from('.hero-copy > *', { y: 30, opacity: 0, duration: .8, stagger: .12, ease: 'power3.out' });
-    gsap.from('.stage .phone', { y: 120, opacity: 0, duration: 1, stagger: .15, ease: 'power3.out', delay: .3, clearProps: 'opacity' });
+    gsap.from('.stage', { y: 140, opacity: 0, duration: 1, ease: 'power3.out', delay: .25 });
+    // Phones drift at different speeds while the hero scrolls away
+    [['.p-l', -70], ['.p-c', -30], ['.p-r', -110]].forEach(([s, y]) =>
+      gsap.to(s, { y, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } }));
 
     // Pinned horizontal scroll on desktop, native swipe on mobile
     ScrollTrigger.matchMedia({

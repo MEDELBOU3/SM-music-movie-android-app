@@ -1,8 +1,6 @@
-
 (() => {
   'use strict';
 
-  // SM HUB official Android release
   const RELEASE = {
     url: 'https://github.com/MEDELBOU3/SM-music-movie-android-app/releases/latest/download/SM-HUB-v1.0.0.apk',
     version: '1.0.0',
@@ -11,173 +9,111 @@
     sha256: 'Not published yet'
   };
 
-  const APK_URL = RELEASE.url;
+  const M = 'images/music-mode-ui/';
+  const C = 'images/movie-mode-ui/';
+  const RAILS = {
+    music: [
+      [M + 'discover-music-page.png', 'Discover'],
+      [M + 'music-player.png', 'Player'],
+      [M + 'search-music-page.png', 'Search'],
+      [M + 'likede-music-page.png', 'Liked songs'],
+      [M + 'profile-page.png', 'Profile']
+    ],
+    cinema: [
+      [C + 'home.png', 'Home'],
+      [C + 'explore-movies.png', 'Explore'],
+      [C + 'details-movie-view.png', 'Details'],
+      [C + 'movies-player.png', 'Player'],
+      [C + 'episodes.png', 'Episodes'],
+      [C + 'saved.png', 'Saved'],
+      [C + 'netflix-network.png', 'Netflix'],
+      [C + 'amazon-prime-net.png', 'Prime Video'],
+      [C + 'disneyplus-net.png', 'Disney+'],
+      [C + 'hbo-net.png', 'HBO'],
+      [C + 'appleTvplus-net.png', 'Apple TV+'],
+      [C + 'crunchyrool-net.png', 'Crunchyroll'],
+      [C + 'settings-movies-mode.png', 'Settings']
+    ]
+  };
 
   document.addEventListener('DOMContentLoaded', () => {
-    const root = document.documentElement;
+    const draw = () => window.lucide && window.lucide.createIcons();
 
-    // Lucide icons
-    const draw = () => {
-      if (window.lucide) {
-        window.lucide.createIcons();
-      }
-    };
-
-    draw();
-
-    // Current year
-    const yearElement = document.getElementById('yr');
-
-    if (yearElement) {
-      yearElement.textContent = new Date().getFullYear();
-    }
-
-    // Mobile navigation
-    const nav = document.getElementById('nav');
-    const menu = document.querySelector('.menu');
-
-    const setMenu = (open) => {
-      if (!nav || !menu) return;
-
-      nav.classList.toggle('open', open);
-
-      menu.setAttribute('aria-expanded', String(open));
-      menu.setAttribute(
-        'aria-label',
-        open ? 'Close menu' : 'Open menu'
-      );
-
-      menu.innerHTML = `
-        <i data-lucide="${open ? 'x' : 'menu'}"
-           aria-hidden="true"></i>
-      `;
-
-      draw();
-    };
-
-    if (nav && menu) {
-      menu.addEventListener('click', () => {
-        setMenu(!nav.classList.contains('open'));
-      });
-
-      nav.querySelectorAll('a').forEach((link) => {
-        link.addEventListener('click', () => {
-          setMenu(false);
-        });
-      });
-
-      document.addEventListener('keydown', (event) => {
-        if (
-          event.key === 'Escape' &&
-          nav.classList.contains('open')
-        ) {
-          setMenu(false);
-          menu.focus();
-        }
-      });
-    }
-
-    // APK download
-    const downloadButton = document.getElementById('dl');
-    const downloadNote = document.getElementById('dl-note');
-
-    if (downloadButton && APK_URL) {
-      downloadButton.href = APK_URL;
-
-      downloadButton.setAttribute(
-        'download',
-        'SM-HUB-v1.0.0.apk'
-      );
-
-      downloadButton.setAttribute(
-        'aria-label',
-        'Download SM HUB version 1.0.0 for Android'
-      );
-
-      if (downloadNote) {
-        downloadNote.textContent =
-          'Android 7.0 or later · Version 1.0.0 · 18.74 MB';
-      }
-    } else if (downloadButton) {
-      downloadButton.addEventListener('click', (event) => {
-        event.preventDefault();
-
-        if (downloadNote) {
-          downloadNote.textContent =
-            'Download is temporarily unavailable.';
-        }
-      });
-    }
-
-    // Release information
-    document.querySelectorAll('[data-rel]').forEach((element) => {
-      const key = element.dataset.rel;
-      element.textContent = RELEASE[key] || '—';
+    // Build screen rails
+    document.querySelectorAll('[data-rail]').forEach((track) => {
+      track.innerHTML = RAILS[track.dataset.rail].map(([src, name]) =>
+        `<figure class="shot"><div class="phone"><img src="${src}" alt="${name} screen" loading="lazy"></div><figcaption>${name}</figcaption></figure>`
+      ).join('');
     });
 
-    // Ticker animation controls
-    const ticker = document.querySelector('.ticker');
-    const tickButton = document.querySelector('.tick-btn');
+    draw();
+    document.getElementById('yr').textContent = new Date().getFullYear();
 
-    if (ticker && tickButton) {
-      tickButton.addEventListener('click', () => {
-        const paused = ticker.classList.toggle('paused');
+    // Mobile menu
+    const nav = document.getElementById('nav');
+    const menu = document.querySelector('.menu');
+    const setMenu = (open) => {
+      nav.classList.toggle('open', open);
+      menu.setAttribute('aria-expanded', String(open));
+      menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      menu.innerHTML = `<i data-lucide="${open ? 'x' : 'menu'}" aria-hidden="true"></i>`;
+      draw();
+    };
+    menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+    nav.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); }
+    });
 
-        tickButton.setAttribute(
-          'aria-pressed',
-          String(paused)
-        );
+    // Download + release info
+    const dl = document.getElementById('dl');
+    const note = document.getElementById('dl-note');
+    dl.href = RELEASE.url;
+    dl.setAttribute('download', 'SM-HUB-v' + RELEASE.version + '.apk');
+    dl.setAttribute('aria-label', 'Download SM HUB version ' + RELEASE.version + ' for Android');
+    note.textContent = 'Android 7.0 or later, version ' + RELEASE.version + ', ' + RELEASE.size;
+    document.querySelectorAll('[data-rel]').forEach((el) => { el.textContent = RELEASE[el.dataset.rel] || '-'; });
 
-        tickButton.setAttribute(
-          'aria-label',
-          paused ? 'Play animation' : 'Pause animation'
-        );
+    // Image fallback
+    document.querySelectorAll('img').forEach((img) =>
+      img.addEventListener('error', () => { img.style.minHeight = '200px'; img.style.background = '#1d1d1d'; }, { once: true }));
 
-        tickButton.innerHTML = `
-          <i data-lucide="${paused ? 'play' : 'pause'}"
-             aria-hidden="true"></i>
-        `;
+    // Motion
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced || !window.gsap || !window.ScrollTrigger) return;
+    gsap.registerPlugin(ScrollTrigger);
 
-        draw();
-      });
-    }
+    // One orchestrated moment: hero entrance
+    gsap.from('.hero-copy > *', { y: 30, opacity: 0, duration: .8, stagger: .12, ease: 'power3.out' });
+    gsap.from('.stage .phone', { y: 120, opacity: 0, duration: 1, stagger: .15, ease: 'power3.out', delay: .3, clearProps: 'opacity' });
 
-    // Scroll reveal
-    // Respect the user's reduced-motion preference.
-    if (
-      !window.matchMedia('(prefers-reduced-motion: reduce)').matches &&
-      'IntersectionObserver' in window
-    ) {
-      root.classList.add('js');
-
-      const observer = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('in');
-              observer.unobserve(entry.target);
+    // Pinned horizontal scroll on desktop, native swipe on mobile
+    ScrollTrigger.matchMedia({
+      '(min-width: 861px)': () => {
+        document.querySelectorAll('.hs').forEach((sec) => {
+          const track = sec.querySelector('.hs-track');
+          const bar = sec.querySelector('.hs-bar i');
+          sec.classList.add('pin');
+          const dist = () => Math.max(0, track.scrollWidth - innerWidth);
+          gsap.to(track, {
+            x: () => -dist(), ease: 'none',
+            scrollTrigger: {
+              trigger: sec, pin: true, scrub: .6, anticipatePin: 1,
+              end: () => '+=' + dist(), invalidateOnRefresh: true,
+              onUpdate: (s) => { bar.style.transform = `scaleX(${s.progress})`; }
             }
           });
-        },
-        {
-          rootMargin: '0px 0px -10% 0px'
-        }
-      );
+        });
+        return () => document.querySelectorAll('.hs').forEach((s) => s.classList.remove('pin'));
+      }
+    });
 
-      document.querySelectorAll('.reveal').forEach((element) => {
-        observer.observe(element);
-      });
-    }
-
-    // Graceful fallback for missing images
-    document.querySelectorAll('img').forEach((image) => {
-      image.addEventListener(
-        'error',
-        () => {
-          image.classList.add('missing');
-        },
-        { once: true }
-      );
+    // Gentle reveal for content blocks below the rails
+    document.documentElement.classList.add('gsap');
+    document.querySelectorAll('.card,.steps li,.faq details,.cta').forEach((el) => el.classList.add('rv'));
+    ScrollTrigger.batch('.rv', {
+      start: 'top 90%', once: true,
+      onEnter: (els) => gsap.to(els, { opacity: 1, y: 0, duration: .6, stagger: .08, ease: 'power2.out' })
     });
   });
 })();

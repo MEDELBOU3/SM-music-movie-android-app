@@ -26,3 +26,14 @@ if(window.gsap&&window.ScrollTrigger&&!matchMedia('(prefers-reduced-motion: redu
  addEventListener('load',()=>ScrollTrigger.refresh());
 }
 
+const bar=document.querySelector('.bar');
+const progress=()=>bar.style.transform=`scaleX(${scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)})`;
+addEventListener('scroll',progress,{passive:true});
+document.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{
+  if(d.open)document.querySelectorAll('details').forEach(o=>o!==d&&(o.open=false));
+  window.ScrollTrigger&&ScrollTrigger.refresh();
+}));
+if(window.gsap&&window.ScrollTrigger&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  gsap.utils.toArray('.info h2,.grid li,.facts div').forEach(el=>
+    gsap.from(el,{y:50,opacity:0,duration:.8,ease:'power3.out',clearProps:'all',scrollTrigger:{trigger:el,start:'top 92%',once:true}}));
+}

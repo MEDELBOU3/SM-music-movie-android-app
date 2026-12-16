@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MEDELBOU3/SM-music-movie-android-app/releases/latest"><b>Download the APK</b></a> ·
+  <a href="https://medelbou3.github.io/SM-music-movie-android-app/"><b>Download the APK</b></a> ·
   <a href="https://github.com/MEDELBOU3/SM-music-movie-android-app/issues">Report a problem</a> ·
-  <a href="privacy.html">Privacy policy</a>
+  <a href="https://medelbou3.github.io/SM-music-movie-android-app/privacy.html">Privacy policy</a> · <a href="https://medelbou3.github.io/SM-music-movie-android-app/docs.html">App guide</a>
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@
 
 ## Install
 
-1. Download the latest APK from the [Releases page](https://github.com/MEDELBOU3/SM-music-movie-android-app/releases/latest).
+1. Download the latest APK from the [official SM HUB website](https://medelbou3.github.io/SM-music-movie-android-app/).
 2. When Android asks, allow installs from your browser (**Settings > Allow from this source**).
 3. Open the file and tap **Install**.
 4. Open SM HUB, create an account to sync your data, and start listening.
@@ -85,11 +85,9 @@ Google gives each project a free daily quota, 10,000 units by default. Searches 
 
 > **Keep your key private.** Never post a screenshot with the key visible, and never commit it to a repository. If a key leaks, delete it in the Cloud Console and create a new one.
 
-## Build from source
+## App documentation
 
-1. Clone the repository and open it in **Android Studio**.
-2. Create a Firebase project, enable **Authentication**, and add its `google-services.json` to the `app/` folder.
-3. Let Gradle sync, then run the `app` configuration on a device or emulator (Android 7.0, API 24, or newer).
+The public repository hosts the website and signed APK releases. See the [app guide](https://medelbou3.github.io/SM-music-movie-android-app/docs.html) for installation, playback, subtitles, sync, and troubleshooting.
 
 ## Tech stack
 
@@ -97,7 +95,7 @@ Kotlin, Jetpack Compose, Media3 ExoPlayer, Firebase Authentication and sync, You
 
 ## Privacy
 
-Account data is handled by Google Firebase, and offline content stays on your phone. Read the full [privacy policy](privacy.html).
+Account data is handled by Google Firebase, and offline content stays on your phone. Read the full [privacy policy](https://medelbou3.github.io/SM-music-movie-android-app/privacy.html).
 
 ## Disclaimer
 

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0d0d">
+  <meta name="description" content="How to install, update, and use SM HUB for Android, including Music, Cinema, offline playback, subtitles, and account sync.">
+  <link rel="canonical" href="https://medelbou3.github.io/SM-music-movie-android-app/docs.html">
+  <title>App guide | SM HUB</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="content-page" id="top">
+<a class="doc-skip" href="#main">Skip to content</a>
+<header class="doc-header"><div class="doc-frame doc-header-inner">
+  <a class="doc-brand" href="./" aria-label="SM HUB home"><span aria-hidden="true">▶</span> SM HUB</a>
+  <nav class="doc-primary" aria-label="Main navigation">
+    <a href="./">Home</a><a href="docs.html" aria-current="page">Guide</a><a href="privacy.html">Privacy</a>
+  </nav>
+  <a class="doc-download" data-download href="https://github.com/MEDELBOU3/SM-music-movie-android-app/releases/download/v1.1.0/SM-HUB-v1.1.0.apk"><span aria-hidden="true">↓</span> Download APK</a>
+</div></header>
+<main id="main" class="doc-frame">
+  <header class="doc-intro">
+    <p class="doc-kicker">SM HUB / DOCUMENTATION</p>
+    <h1>App guide</h1>
+    <p>Install SM HUB on Android, learn how Music and Cinema work, and get help with offline playback, subtitles, and account sync.</p>
+    <div class="doc-actions"><a class="doc-download" data-download href="https://github.com/MEDELBOU3/SM-music-movie-android-app/releases/download/v1.1.0/SM-HUB-v1.1.0.apk"><span aria-hidden="true">↓</span> Download for Android</a><span>Android 7.0+ <span aria-hidden="true">·</span> Signed release <strong data-version>v1.1.0</strong></span></div>
+  </header>
+  <div class="doc-layout">
+    <nav class="doc-toc" aria-label="On this page">
+      <p>ON THIS PAGE</p>
+      <a href="#getting-started">Install and update</a><a href="#music">Music mode</a><a href="#cinema">Cinema mode</a><a href="#offline">Offline playback</a><a href="#subtitles">Subtitles</a><a href="#account">Account and sync</a><a href="#youtube-key">YouTube API key</a><a href="#troubleshooting">Troubleshooting</a><a href="#release-notes">Release notes</a><a href="#about">About the app</a>
+    </nav>
+    <article class="doc-prose">
+      <section id="getting-started">
+        <h2>Install and update</h2>
+        <p>SM HUB is an Android app distributed as a signed APK. It needs Android 7.0 (API 24) or newer and an internet connection for online features.</p>
+        <ol>
+          <li>Tap <strong>Download for Android</strong> above. The APK downloads directly without a GitHub page in between.</li>
+          <li>Open the finished file from your browser’s downloads or the Android Files app.</li>
+          <li>Tap <strong>Install</strong>. If Android asks, allow installs from the app that opened the APK. You can turn that permission off afterward.</li>
+          <li>Open SM HUB and choose <strong>Music</strong> or <strong>Cinema</strong>. Sign in if you want to sync supported account data.</li>
+        </ol>
+        <p class="doc-callout"><strong>Updating from the official GitHub version?</strong> Install the new release over the existing app. Don’t uninstall first if you want to keep downloads and other data stored only on the phone.</p>
+      </section>
+      <section id="music">
+        <h2>Music mode</h2>
+        <ul>
+          <li><strong>Discover:</strong> browse charts, trending tracks, and genres.</li>
+          <li><strong>Search:</strong> look up a track, artist, or title.</li>
+          <li><strong>Library:</strong> like tracks, create playlists, and find saved music.</li>
+          <li><strong>Player:</strong> control playback and the queue. Background playback lets you keep listening while using other apps.</li>
+        </ul>
+        <p>If charts and search are empty, check your connection first. If the shared YouTube key has reached its quota, see <a href="#youtube-key">YouTube API key</a>.</p>
+      </section>
+      <section id="cinema">
+        <h2>Cinema mode</h2>
+        <p>Browse or search for a movie or series. Open its details to see the description, trailers when available, and season and episode lists for series. Save titles you want to find again.</p>
+        <p>Catalog filters include Netflix, Prime Video, Disney+, HBO, Apple TV+, and Crunchyroll. TMDB provides movie and series information. These listings do not include subscriptions or guarantee that a title is playable or downloadable.</p>
+      </section>
+      <section id="offline">
+        <h2>Offline playback</h2>
+        <ol>
+          <li>While online, choose a title or episode that offers a download and let the transfer finish.</li>
+          <li>Open it from the app’s downloads library. After a successful download, you can play it without a connection.</li>
+          <li>Use the offline player’s subtitle controls to import a file or search online before going offline.</li>
+        </ol>
+        <p>Offline videos stay on the device that downloaded them. Signing in on another device does not copy those files.</p>
+      </section>
+      <section id="subtitles">
+        <h2>Subtitles</h2>
+        <p>Open a <strong>downloaded video</strong> and use the player’s <strong>Subtitles</strong> control.</p>
+        <ul>
+          <li><strong>Find online:</strong> choose <strong>Find subtitles online</strong>, pick a language, tap <strong>Search</strong>, and select the result that matches your movie or episode. This uses OpenSubtitles and needs an internet connection. No personal OpenSubtitles key is required for the default search.</li>
+          <li><strong>Import from your phone:</strong> pick a local SRT, WebVTT, ASS, SSA, TTML, or DFXP file. ZIP and GZIP subtitle archives also work. Importing a new file replaces the current imported subtitle for that video.</li>
+          <li><strong>Position:</strong> use the subtitle position controls if text is too close to the bottom edge. v1.1.0 raises captions in the offline player, including in fullscreen.</li>
+        </ul>
+        <p>If the text is out of sync, try another release of the subtitle for your exact cut or episode. If online search finds nothing or reaches a download limit, you can still import a local file.</p>
+      </section>
+      <section id="account">
+        <h2>Account and sync</h2>
+        <p>Signing in through Firebase lets you sync supported favorites, playlists, and profile settings. Downloaded media and imported subtitle files aren’t transferred by account sync. See the <a href="privacy.html">privacy page</a> for the policy and its current status.</p>
+      </section>
+      <section id="youtube-key">
+        <h2>Optional YouTube API key</h2>
+        <p>Music discovery uses the YouTube Data API. If the app’s shared key reaches its quota, you can add your own. This setting is for <strong>Music</strong>; it does not affect OpenSubtitles or Cinema.</p>
+        <ol>
+          <li>In the <a href="https://console.cloud.google.com/">Google Cloud Console</a>, choose a project, enable <strong>YouTube Data API v3</strong>, then create an API key under <strong>APIs &amp; Services → Credentials</strong>. See <a href="https://developers.google.com/youtube/data/getting-started">Google’s setup guide</a> for details.</li>
+          <li>In SM HUB, open <strong>Profile</strong> and tap the key icon.</li>
+          <li>Enter the key in <strong>YouTube Data API v3 Key</strong> and tap <strong>Save &amp; Reload</strong>. Leave it blank to return to the built-in key.</li>
+        </ol>
+        <p class="doc-callout">Keep your key private. Don’t include it in screenshots, issue reports, or source files.</p>
+      </section>
+      <section id="troubleshooting">
+        <h2>Troubleshooting</h2>
+        <div class="doc-questions">
+          <details><summary>The APK won’t install</summary><p>Check your Android version and make sure the file downloaded completely. Use the signed APK from this site. Android Studio debug builds can have a different signing key, which prevents an in-place update to the public build.</p></details>
+          <details><summary>My download won’t play offline</summary><p>Confirm the transfer finished and open the file from the downloads library. Not every title or streaming source supports offline playback.</p></details>
+          <details><summary>Subtitles are missing or in the wrong language</summary><p>Check the selected search language, and choose an exact title, season, and episode match. If online results are unavailable, try a supported local subtitle file.</p></details>
+          <details><summary>I don’t see my library on another phone</summary><p>Sign in with the same account, then check your connection so the app can sync. Offline files are local and don’t transfer through sign-in.</p></details>
+        </div>
+        <p>Still stuck? <a href="https://github.com/MEDELBOU3/SM-music-movie-android-app/issues">Report a problem</a> with the app version, Android version, device model, and steps to reproduce it. Leave out passwords, API keys, and account details.</p>
+      </section>
+      <section id="release-notes">
+        <h2>What changed in v1.1.0</h2>
+        <ul><li>Multilingual OpenSubtitles search without entering a personal key.</li><li>Local subtitle import for more formats, including ZIP and GZIP archives.</li><li>Higher caption placement in normal and fullscreen offline playback.</li></ul>
+      </section>
+      <section id="about">
+        <h2>About SM HUB</h2>
+        <p>SM HUB is an independent Android project by Mohamed El-Bouanani. It uses Kotlin, Jetpack Compose, and Media3 for the Android experience, Firebase for sign-in and sync, YouTube Data API for music discovery, TMDB for catalog information, and OpenSubtitles for subtitle search.</p>
+        <p>The Android source is not included in the public download repository. SM HUB is not affiliated with the platforms shown in its catalogs.</p>
+      </section>
+    </article>
+  </div>
+</main>
+<footer class="doc-footer"><div class="doc-frame doc-footer-inner"><a class="doc-brand" href="./">SM HUB</a><div><a href="docs.html">App guide</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/MEDELBOU3/SM-music-movie-android-app/issues">Report a problem</a></div><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>

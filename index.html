@@ -27,7 +27,7 @@
   <header class="header">
     <div class="wrap topbar">
       <a class="brand" href="./" aria-label="SM HUB home"><span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#icon-play"></use></svg></span><span>SM HUB</span></a>
-      <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#install">Install</a><a href="#faq">FAQ</a></nav>
+      <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#whats-new">What’s new</a><a href="#install">Install</a><a href="#faq">FAQ</a></nav>
       <a class="button button-small" data-download href="https://github.com/MEDELBOU3/SM-music-movie-android-app/releases/download/v1.1.0/SM-HUB-v1.1.0.apk"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg><span>Download APK</span></a>
     </div>
   </header>
@@ -60,6 +60,31 @@
       </div>
       <p class="catalog-note">Movie and series information comes from TMDB. SM HUB is independent and isn’t affiliated with the platforms listed in the app.</p>
     </section>
+    <section class="wrap section" id="experience" aria-labelledby="experience-title">
+      <p class="eyebrow">A CLOSER LOOK</p>
+      <h2 id="experience-title">Two modes, one library.</h2>
+      <div class="experience-grid">
+        <article class="experience music-story">
+          <div><span class="story-label">01 / MUSIC MODE</span><h3>From charts<br>to your queue.</h3><p>Find trending tracks or search for a song. Save favorites, make playlists, and keep the queue playing in the background.</p></div>
+          <img src="images/discover-music-mode.jpg" alt="Music discovery screen showing charts and tracks" loading="lazy" width="360" height="780">
+        </article>
+        <article class="experience cinema-story">
+          <div><span class="story-label">02 / CINEMA MODE</span><h3>Find a show.<br>Pick an episode.</h3><p>Browse movie and series details, seasons, episodes, and trailers. Find saved titles again from your library.</p></div>
+          <img src="images/episodes-view.png" alt="Series details with a list of episodes" loading="lazy" width="360" height="780">
+        </article>
+      </div>
+      <p class="catalog-note">Cinema includes catalog filters for Netflix, Prime Video, Disney+, HBO, Apple TV+, and Crunchyroll. A catalog listing doesn’t include a subscription or platform access.</p>
+    </section>
+    <section class="wrap section" id="whats-new" aria-labelledby="news-title">
+      <div class="news-grid">
+        <div><p class="eyebrow">RELEASE NOTES <span class="release-chip">v1.1.0</span></p><h2 id="news-title">Better subtitles,<br>especially offline.</h2><p class="install-intro">Find a subtitle, bring your own file, or keep watching in fullscreen without captions hugging the bottom edge.</p><a class="text-link" href="#install">Install or update <span aria-hidden="true">→</span></a></div>
+        <ol class="change-list">
+          <li><span class="change-type">NEW</span><div><strong>Search in your preferred language</strong><p>Find OpenSubtitles results for a downloaded video without setting up an API key.</p></div></li>
+          <li><span class="change-type">NEW</span><div><strong>Import more subtitle files</strong><p>Use SRT, WebVTT, ASS/SSA, or TTML/DFXP. ZIP and GZIP subtitle archives can also be imported.</p></div></li>
+          <li><span class="change-type change-fix">FIX</span><div><strong>Captions sit higher in the offline player</strong><p>Improved placement in normal and fullscreen playback so text is less likely to be clipped.</p></div></li>
+        </ol>
+      </div>
+    </section>
     <section class="wrap section" id="install" aria-labelledby="install-title">
       <div class="install">
         <div><p class="eyebrow">INSTALL OR UPDATE</p><h2 id="install-title">Get SM HUB on your phone.</h2><p class="install-intro">Already installed v1.0.0 from GitHub? Install the new APK over it to keep your app data.</p><a class="button button-primary" data-download href="https://github.com/MEDELBOU3/SM-music-movie-android-app/releases/download/v1.1.0/SM-HUB-v1.1.0.apk"><svg class="icon" aria-hidden="true"><use href="#icon-download"></use></svg><span>Download APK</span></a><p class="install-meta"><span data-version>v1.1.0</span> · <span data-size>20.6 MB</span> · Signed release</p></div>
@@ -76,6 +101,7 @@
         <details><summary>Which devices are supported?</summary><p>SM HUB is free for phones and tablets running Android 7.0 or later. The APK cannot be installed on iPhone.</p></details>
         <details><summary>How do I find or import subtitles?</summary><p>Open a downloaded video, go to Subtitles, and select Find subtitles online or import a local subtitle file. Select your preferred language before searching.</p></details>
         <details><summary>Why isn’t Music loading?</summary><p>The shared YouTube Data API key has a daily quota. If you have your own key, open Profile, tap the key icon, then choose Save &amp; Reload. This is separate from subtitle search.</p></details>
+        <details><summary>Android says the app wasn’t installed. What now?</summary><p>Make sure the file finished downloading and that your phone runs Android 7.0 or later. If you installed an Android Studio debug build, it may be signed differently from the public APK. Don’t uninstall an existing copy unless you’re willing to lose data stored only in that copy.</p></details>
         <details><summary>What is saved to my account?</summary><p>Signing in syncs profile settings, favorites, and playlists. Offline media remains on your phone. See the <a href="privacy.html">privacy policy</a> for details.</p></details>
       </div>
     </section>

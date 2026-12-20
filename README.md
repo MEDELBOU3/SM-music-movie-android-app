@@ -103,4 +103,4 @@ SM HUB is an independent project. It is not affiliated with or endorsed by YouTu
 
 ## Author
 
-Made by [Mohamed El-bouanani (MEDELBOU3)](https://github.com/MEDELBOU3). Portfolio: [medelbou3.github.io/simoelbcv1](https://medelbou3.github.io/simoelbcv1/)
+Made by [Mohamed El-bouanani (MEDELBOU3)](https://github.com/MEDELBOU3). Portfolio: [https://medelbou3.github.io/My-portfolio/]((https://medelbou3.github.io/My-portfolio/))
